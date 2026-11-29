@@ -13,7 +13,7 @@ categories = ["no-std", "parsing"]
 path = "./unfmt.rs"
 
 [dependencies]
-bstr = "1.14.0"
+bstr = "1.0.0"
 unfmt_macros = { path = "unfmt_macros", version = "0.3.4" }
 
 [lints]
