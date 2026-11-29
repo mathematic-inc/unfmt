@@ -14,10 +14,10 @@ path = "./unfmt_macros.rs"
 proc-macro = true
 
 [dependencies]
-bstr = "1.14.0"
-proc-macro2 = "1.0.107"
-quote = "1.0.47"
-syn = "3.0.10"
+bstr = "1.0.0"
+proc-macro2 = "1.0.0"
+quote = "1.0.0"
+syn = ">=1.0.0, <4"
 
 [lints]
 workspace = true
